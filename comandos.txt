@@ -1,2 +1,0 @@
-npm install -g @nestjs/cli
-nest g class/service/controller [--flat] <nombre>
